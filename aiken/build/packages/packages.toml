@@ -1,0 +1,14 @@
+[[packages]]
+name = "aiken-lang/stdlib"
+version = "1.9.0"
+source = "github"
+
+[[packages]]
+name = "sidan-lab/whisky"
+version = "v1.0.26"
+source = "github"
+
+[[packages]]
+name = "sidan-lab/rum"
+version = "v0.3.4"
+source = "github"
